@@ -1,0 +1,8 @@
+Start: 271 projects
+  - not_residential_or_commercial  dropped   1  (KA 0, WB 1)  -> 270 left
+  - government_body                dropped   0  (KA 0, WB 0)  -> 270 left
+  - plotted_layout                 dropped  64  (KA 64, WB 0)  -> 206 left
+  - size_not_listed                dropped   2  (KA 0, WB 2)  -> 204 left
+  - too_small                      dropped 140  (KA 38, WB 102)  -> 64 left
+Note: West Bengal RERA lists no tower count, so WB projects are judged on 50+ units only.
+Kept: 64  (KA 54, WB 10)

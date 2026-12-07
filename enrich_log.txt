@@ -1,0 +1,71 @@
+SERENITY GREENS                     no website
+Santorra  at Godrej MSR City        strong   page=yes contact=+918287882878
+BINARY THE FOUR                     no website
+Purva Horizon                       strong   page=yes contact=sales@puravankara.com
+FORTUNE INFINITY                    no website
+ARYAN ALTURRA                       unknown  page=no contact=+919108845588
+Floris & Commercial at Brigade Auto strong   page=yes contact=18001029977
+PSR VANASREE PHASE-III              weak     page=yes contact=info@psrbuildersanddevelopers.com
+SANJEEVINI AARKA                    no website
+HASIRU VISTHARA                     weak     page=no contact=contact@hasirugroup.in
+MANA SKANDA THE RIGHT LIFE T14-18   https://www.neobuildventures.com: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)>
+SUPREME IRIS                        no website
+SATTVA AMRITYA                      strong   page=yes contact=connect@sattvagroup.in
+AVANA                               weak     page=no contact=marketing@sipaniproperties.com
+Prestige Avon                       weak     page=no contact=-
+Bold Alturas                        https://www.bolddevelopers.com: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>
+MUKUNDA NEXUS                       weak     page=yes contact=enquiry@mukundadevelopers.com
+MANA SKANDA THE RIGHT LIFE T12A&B   https://www.neobuildventures.com: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)>
+SLV MIRAE                           no website
+DivyaSree Quiet Side                strong   page=yes contact=+918043284111
+Disha Whitehill Towers              unknown  page=no contact=sales@dishawhitehill.com
+NVG SEATTLE                         https://nvggroupprojects.com: HTTP Error 406: Not Acceptable
+RANAV AIRA                          weak     page=no contact=sales@ranavgroup.com
+SHREE VARI AURA                     no website
+SRI NANDANA PARADISE                no website
+   skipped info@srisainandanabuilder.com: domain has no mail server
+SRI SAI NANDANA ARISE               weak     page=no contact=info@srisainandanabuilders.com
+BREEZE AND BLOOM BY ARCHISH INFRA   no website
+Sri Nandana Signature               no website
+   skipped info@felicityadobe.com: domain has no mail server
+   skipped info@felicityadobe.com: domain has no mail server
+   skipped info@felicityadobe.com: domain has no mail server
+SWARNA GRIHA VISTARA                strong   page=yes contact=-
+SIDVIN SYMMETRA                     no website
+SUKALPA LEGACY                      no website
+NVT WHISPERING HUES                 strong   page=yes contact=contact@nvtqualitygroup.com
+ANANDAA AIRA                        no website
+BAVANTICA BY BHAVISHA HOMES         weak     page=yes contact=+918884000380
+SREEYAN SORIN                       no website
+ANURAAG ADEEP                       no website
+SIGNATURE CNR MARVEL                https://signaturedwellings.in: HTTP Error 403: Forbidden
+SILVER HORIZON                      weak     page=no contact=-
+ELEGANT PARADISE                    no website
+IN THE WAKE OF LIGHT                weak     page=no contact=contact@42estates.com
+THE FORMIST RIDGE                   weak     page=yes contact=+919071758888
+Eswar Sripati                       no website
+Sharadindu Stage VI                 none     page=yes contact=sales@sreeseniorhomes.in
+PARAMOUNT HARMONY                   unknown  page=no contact=-
+AMRUTHA MMK LUMINA                  no website
+HM Eterno                           weak     page=no contact=+918042555555
+Prestige JRC Signature Towers       weak     page=no contact=-
+Stonebridge Grand Maxoria           no website
+CANDEUR ICON PHASE I                unknown  page=no contact=enquiry@candeur.in
+CANDEUR ICON PHASE II               unknown  page=no contact=enquiry@candeur.in
+21st Castle Novelle Boulevard       https://www.21stcastle.com: <urlopen error [Errno 11001] getaddrinfo failed>
+VAILANKANNI HEIGHTS                 no website
+Assetz Naru & Nami Phase 1          weak     page=yes contact=enquiries@assetzproperty.com
+DHARA KALPA                         no website
+AROHA PHASE I                       weak     page=no contact=sales@psgroup.in
+DTC CENTRAL VISTA PHASE - 1         unknown  page=no contact=+919830585856
+KALPA VRIKSH                        no website
+RAJWADA SPRINGHILLS PHASE - I       none     page=no contact=businesshead@rajwadagroup.in
+ELYSIANN BY SYMPHONY                strong   page=yes contact=+918100208200
+Fortune Ikigai Phase - 1            weak     page=yes contact=+919163281999
+BLUE ONYX COMPLEX PH-II             none     page=yes contact=-
+NATARAJ GREENS - BLOCK 1 (ANANDA)   no website
+MAGNOLIA SUNDAE                     no website
+MAA SARADA APARTMENT                no website
+
+64 leads | website 39 | site reachable 33 | project page 16 | contact 27
+visuals: none 3, weak 16, strong 8, unknown 37
