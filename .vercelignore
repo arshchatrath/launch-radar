@@ -1,0 +1,5 @@
+cache/
+__pycache__/
+run_full.out
+*.py
+*.txt
